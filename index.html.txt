@@ -1,0 +1,116 @@
+index.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shahas Shajer KK | Social Media Specialist Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">SHAHAS KK</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Shahas Shajer KK</h1>
+            <h2>Dynamic Social Media Specialist & Analyst</h2>
+            <p>I leverage **analytical data** to craft engaging content, drive online growth, and build powerful brand presence across platforms. Based in Dubai.</p>
+            <a href="#projects" class="cta-button">View My Impact</a>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2>Featured Projects & Impact</h2>
+        <div class="project-grid">
+
+            <div class="project-card">
+                <h3>Website Traffic Optimization Case Study</h3>
+                <p class="role">Social Media Analyst, Middle East Communications Network</p>
+                <p>Collaborated with the marketing team to optimize web content and improve user experience.</p>
+                <div class="result">
+                    <span>RESULT:</span>
+                    Achieved a **15% increase in website traffic** by strategically aligning social media content with web optimization efforts.
+                </div>
+                <a href="https://via.placeholder.com/600x400.png?text=Detailed+Case+Study+PDF" target="_blank" class="project-link">View Detailed Analysis</a>
+            </div>
+
+            <div class="project-card">
+                <h3>System & Process Streamlining</h3>
+                <p class="role">IT & Social Media Management</p>
+                <p>Assisted in the implementation of new software tools for social media management and conducted routine system checks to ensure IT infrastructure stability.</p>
+                <div class="result">
+                    <span>IMPACT:</span>
+                    Prevented downtime during critical marketing initiatives and **streamlined content scheduling and reporting processes** for the team.
+                </div>
+                <a href="https://via.placeholder.com/600x400.png?text=Sample+Process+Documentation" target="_blank" class="project-link">View Documentation Sample</a>
+            </div>
+            
+            <div class="project-card">
+                <h3>E-commerce Website Development</h3>
+                <p class="role">Front-End & Back-End Development (Personal Project)</p>
+                <p>Designed and built a full-stack e-commerce site using modern web-design trends with a focus on secured user experience.</p>
+                <div class="result">
+                    <span>SKILLS DEMONSTRATED:</span>
+                    **Front-End:** HTML, JavaScript, JQuery. **Back-End:** Django framework with secured authentication.
+                </div>
+                <a href="https://via.placeholder.com/600x400.png?text=Link+to+E-commerce+Demo" target="_blank" class="project-link">View Live Demo</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <h2>Expertise & Technical Skills</h2>
+        <div class="skills-container">
+            <div class="skill-category">
+                <h3>Social Media & Strategy</h3>
+                <ul>
+                    <li>Content Strategy & Creation</li>
+                    <li>Social Media Analytics & Reporting</li>
+                    <li>Audience Insights & Growth Hacking</li>
+                    <li>**Salesforce Strategy** & Implementation</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3>Programming & IT Infrastructure</h3>
+                <ul>
+                    <li>**Web Designing:** HTML, CSS, JavaScript, JQuery</li>
+                    <li>**Backend:** Django Framework, Node.js</li>
+                    <li>**Development:** Python Development</li>
+                    <li>**IT/Networking:** Routine System Checks, CCNA, Cybersecurity</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    
+    <section id="contact" class="contact">
+        <h2>Let's Collaborate</h2>
+        <p>Ready to bring dynamic and analytical expertise to your next project. Connect with me directly or through my professional networks.</p>
+        <div class="contact-info">
+            <p>Email: **shahasshajar@gmail.com**</p>
+            <p>Phone: **+971 52 316 5659**</p>
+        </div>
+        <div class="social-links">
+            <a href="https://linkedin.com/in/yourlinkedinprofile" target="_blank">LinkedIn Profile</a>
+            <a href="mailto:shahasshajar@gmail.com">Send Email</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Shahas Shajer KK. Based in Dubai, UAE.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
